@@ -4,99 +4,39 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 1.2,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      1.2
-    ]
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=30.9&longitude=75.8&daily=precipitation_sum&timezone=Asia%2FKolkata&forecast_days=10",
+    "risk": "ERROR"
   },
   {
     "name": "Hisar",
     "state": "Haryana",
     "lat": 29.1,
     "lon": 75.7,
-    "forecast_precip_mm": 0.0,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ]
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=29.1&longitude=75.7&daily=precipitation_sum&timezone=Asia%2FKolkata&forecast_days=10",
+    "risk": "ERROR"
   },
   {
     "name": "Jaipur Rural",
     "state": "Rajasthan",
     "lat": 26.9,
     "lon": 75.8,
-    "forecast_precip_mm": 0.0,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ]
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=26.9&longitude=75.8&daily=precipitation_sum&timezone=Asia%2FKolkata&forecast_days=10",
+    "risk": "ERROR"
   },
   {
     "name": "Indore Rural",
     "state": "Madhya Pradesh",
     "lat": 22.7,
     "lon": 75.9,
-    "forecast_precip_mm": 0.0,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ]
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=22.7&longitude=75.9&daily=precipitation_sum&timezone=Asia%2FKolkata&forecast_days=10",
+    "risk": "ERROR"
   },
   {
     "name": "Pune Rural",
     "state": "Maharashtra",
     "lat": 18.5,
     "lon": 73.9,
-    "forecast_precip_mm": 0.0,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
-    ]
+    "error": "503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=18.5&longitude=73.9&daily=precipitation_sum&timezone=Asia%2FKolkata&forecast_days=10",
+    "risk": "ERROR"
   }
 ]
