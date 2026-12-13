@@ -4,7 +4,7 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 0.0,
+    "forecast_precip_mm": 1.2,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -16,7 +16,7 @@
       0.0,
       0.0,
       0.0,
-      0.0
+      1.2
     ]
   },
   {
@@ -44,10 +44,10 @@
     "state": "Rajasthan",
     "lat": 26.9,
     "lon": 75.8,
-    "forecast_precip_mm": 0.2,
+    "forecast_precip_mm": 0.0,
     "risk": "HIGH",
     "daily_precip": [
-      0.2,
+      0.0,
       0.0,
       0.0,
       0.0,
