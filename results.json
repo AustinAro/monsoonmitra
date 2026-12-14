@@ -4,6 +4,26 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
+    "forecast_precip_mm": 0.6,
+    "risk": "HIGH",
+    "daily_precip": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "Hisar",
+    "state": "Haryana",
+    "lat": 29.1,
+    "lon": 75.7,
     "forecast_precip_mm": 1.2,
     "risk": "HIGH",
     "daily_precip": [
@@ -17,26 +37,6 @@
       0.0,
       0.0,
       1.2
-    ]
-  },
-  {
-    "name": "Hisar",
-    "state": "Haryana",
-    "lat": 29.1,
-    "lon": 75.7,
-    "forecast_precip_mm": 0.0,
-    "risk": "HIGH",
-    "daily_precip": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
     ]
   },
   {
