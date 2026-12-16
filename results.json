@@ -4,7 +4,7 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 6.6,
+    "forecast_precip_mm": 0.9,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -13,10 +13,10 @@
       0.0,
       0.0,
       0.0,
+      0.9,
       0.0,
-      1.8,
       0.0,
-      4.8
+      0.0
     ]
   },
   {
