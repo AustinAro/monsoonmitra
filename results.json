@@ -4,17 +4,17 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 52.2,
+    "forecast_precip_mm": 57.0,
     "risk": "MEDIUM",
     "daily_precip": [
       0.0,
       0.0,
       0.0,
       0.0,
+      9.0,
+      7.2,
+      40.8,
       0.0,
-      0.6,
-      0.6,
-      51.0,
       0.0,
       0.0
     ]
@@ -24,17 +24,17 @@
     "state": "Haryana",
     "lat": 29.1,
     "lon": 75.7,
-    "forecast_precip_mm": 16.2,
+    "forecast_precip_mm": 18.3,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
       0.0,
       0.0,
       0.0,
+      0.3,
       0.0,
+      18.0,
       0.0,
-      0.0,
-      16.2,
       0.0,
       0.0
     ]
