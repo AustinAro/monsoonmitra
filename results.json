@@ -4,19 +4,19 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 1.8,
+    "forecast_precip_mm": 18.3,
     "risk": "HIGH",
     "daily_precip": [
-      0.6,
       0.0,
       0.0,
       0.0,
       0.0,
       0.0,
-      0.6,
-      0.6,
+      0.3,
       0.0,
-      0.0
+      0.0,
+      1.8,
+      16.2
     ]
   },
   {
@@ -24,7 +24,7 @@
     "state": "Haryana",
     "lat": 29.1,
     "lon": 75.7,
-    "forecast_precip_mm": 0.0,
+    "forecast_precip_mm": 9.0,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -32,11 +32,11 @@
       0.0,
       0.0,
       0.0,
+      6.6,
       0.0,
       0.0,
       0.0,
-      0.0,
-      0.0
+      2.4
     ]
   },
   {
@@ -44,7 +44,7 @@
     "state": "Rajasthan",
     "lat": 26.9,
     "lon": 75.8,
-    "forecast_precip_mm": 24.0,
+    "forecast_precip_mm": 0.6,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -52,11 +52,11 @@
       0.0,
       0.0,
       0.0,
+      0.6,
       0.0,
       0.0,
-      23.4,
       0.0,
-      0.6
+      0.0
     ]
   },
   {
@@ -64,11 +64,11 @@
     "state": "Madhya Pradesh",
     "lat": 22.7,
     "lon": 75.9,
-    "forecast_precip_mm": 1.4,
+    "forecast_precip_mm": 1.3,
     "risk": "HIGH",
     "daily_precip": [
-      0.6,
-      0.8,
+      1.3,
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -84,10 +84,10 @@
     "state": "Maharashtra",
     "lat": 18.5,
     "lon": 73.9,
-    "forecast_precip_mm": 0.2,
+    "forecast_precip_mm": 0.0,
     "risk": "HIGH",
     "daily_precip": [
-      0.2,
+      0.0,
       0.0,
       0.0,
       0.0,
