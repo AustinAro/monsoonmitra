@@ -4,7 +4,7 @@
     "state": "Punjab",
     "lat": 30.9,
     "lon": 75.8,
-    "forecast_precip_mm": 10.2,
+    "forecast_precip_mm": 0.0,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -15,8 +15,8 @@
       0.0,
       0.0,
       0.0,
-      9.6,
-      0.6
+      0.0,
+      0.0
     ]
   },
   {
@@ -34,8 +34,8 @@
       0.0,
       0.0,
       0.0,
-      0.0,
-      1.8,
+      1.2,
+      0.6,
       0.0
     ]
   },
@@ -64,7 +64,7 @@
     "state": "Madhya Pradesh",
     "lat": 22.7,
     "lon": 75.9,
-    "forecast_precip_mm": 3.0,
+    "forecast_precip_mm": 0.6,
     "risk": "HIGH",
     "daily_precip": [
       0.0,
@@ -75,7 +75,7 @@
       0.0,
       0.0,
       0.0,
-      3.0,
+      0.6,
       0.0
     ]
   },
