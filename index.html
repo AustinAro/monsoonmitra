@@ -1168,6 +1168,7 @@
 
     <!-- Leaflet Map JS -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="env/mapbox-config.js"></script>
     
     <script>
         // Threshold configurations
@@ -1229,16 +1230,28 @@
         });
 
         function initializeMap() {
+            const mapboxToken = window.MAPBOX_ACCESS_TOKEN;
+            const hasMapboxToken = typeof mapboxToken === 'string' && mapboxToken.trim() !== '';
+
             // Leaflet Center on India
             map = L.map('map', {
                 zoomControl: true,
-                attributionControl: false
+                attributionControl: hasMapboxToken
             }).setView([22.5, 78.5], 5);
 
-            // Fetch dark matter tiles (the tactical filter overlay in CSS converts it to green)
-            L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-                maxZoom: 18
-            }).addTo(map);
+            if (hasMapboxToken) {
+                L.tileLayer(`https://api.mapbox.com/styles/v1/mapbox/dark-v11/tiles/512/{z}/{x}/{y}?access_token=${encodeURIComponent(mapboxToken)}`, {
+                    tileSize: 512,
+                    zoomOffset: -1,
+                    maxZoom: 18,
+                    attribution: '© <a href="https://www.mapbox.com/about/maps/">Mapbox</a> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+                }).addTo(map);
+            } else {
+                // Keep the dashboard usable without a configured Mapbox token.
+                L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+                    maxZoom: 18
+                }).addTo(map);
+            }
         }
 
         function loadCustomVillages() {

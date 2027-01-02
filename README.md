@@ -16,6 +16,15 @@ A simple prototype for sending early warnings about monsoon failure risk to rain
 python monsoonmitra.py
 ```
 
+## Mapbox map tiles (optional)
+The dashboard uses Carto map tiles by default. To use Mapbox's dark map style, copy `env/mapbox-config.example.js` to `env/mapbox-config.js` and add your public token:
+
+```js
+window.MAPBOX_ACCESS_TOKEN = "your-mapbox-public-token";
+```
+
+The local config file is ignored by Git. Restrict the token in your Mapbox account to the domains where this dashboard is hosted; public browser tokens are visible to users. Without a token, the dashboard continues to use Carto tiles.
+
 ## Sample output
 ```
 MonsoonMitra - Village Monsoon Risk Assessment
