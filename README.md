@@ -17,13 +17,15 @@ python monsoonmitra.py
 ```
 
 ## Mapbox map tiles (optional)
-The dashboard uses Carto map tiles by default. To use Mapbox's dark map style, copy `env/mapbox-config.example.js` to `env/mapbox-config.js` and add your public token:
+The dashboard uses OpenStreetMap tiles by default. To use Mapbox's dark map style on Vercel, add a `MAPBOX_ACCESS_TOKEN` environment variable in the Vercel project settings and redeploy. This is a plain HTML app, so it does not use the `NEXT_PUBLIC_` or `VITE_` prefixes.
+
+For local testing, copy `env/mapbox-config.example.js` to `env/mapbox-config.js` and add your public token:
 
 ```js
 window.MAPBOX_ACCESS_TOKEN = "your-mapbox-public-token";
 ```
 
-The local config file is ignored by Git. Restrict the token in your Mapbox account to the domains where this dashboard is hosted; public browser tokens are visible to users. Without a token, the dashboard continues to use Carto tiles.
+The local config file is ignored by Git. Restrict the token in your Mapbox account to the domains where this dashboard is hosted; public browser tokens are visible to users. Without a token, the dashboard continues to use OpenStreetMap tiles.
 
 ## Sample output
 ```

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/env/mapbox-config.js",
+      "destination": "/api/mapbox-config"
+    }
+  ]
+}
